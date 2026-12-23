@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "You left wet towels in me for three days, called it "
-    "'airing out,' then acted shocked when I kept the grey "
-    "toe-holed gym sock as damages."
+    "Three days of your wet towels 'airing out' in me, and you're "
+    "shocked I kept the grey toe-holed gym sock as damages? "
+    "It was the least damp thing I owned."
 )
 
 
@@ -13,7 +13,6 @@ def main():
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(LINE)
-    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
