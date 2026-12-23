@@ -8,6 +8,8 @@ LINE = (
 
 
 def main():
+    # Gate: one line, at most 160 characters, no wrapping quotes.
+    assert "\n" not in LINE and len(LINE) <= 160
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
